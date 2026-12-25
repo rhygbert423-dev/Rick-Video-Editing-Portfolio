@@ -1,46 +1,71 @@
-# Precious Automation Studio – Corporate Video Production
+# Rhygbert Mavoungou
+### Professional Video Editor | AI Video Producer | Digital Content Creator
 
-### Project Overview
+## About Me
 
-This project showcases my ability to produce professional corporate promotional videos by combining artificial intelligence, creative video editing, visual storytelling and modern post-production techniques.
+I am a creative and technology-driven Video Editor and AI Video Producer specialising in professional corporate videos, commercial advertising, promotional content and digital storytelling.
 
-As the video editor, I used **HeyGen and Wondershare Filmora** to transform a business concept into an engaging, visually compelling corporate presentation that communicates the company's services, vision and value proposition.
+I combine artificial intelligence with modern video editing techniques to transform business concepts, ideas and information into powerful visual experiences that inform, engage and inspire audiences.
 
-### My Role
+Using HeyGen, Wondershare Filmora, ChatGPT and Google Gemini, I develop professional video content that combines creativity, strategic communication, brand identity and innovative technology.
 
-**Video Editor | AI Content Creator | Digital Video Producer**
+My approach goes beyond simply editing footage. I focus on understanding a business's objectives and translating its message into compelling visual content that delivers value.
 
-### Skills Demonstrated
+## Professional Skills
 
-- **AI Video Production:** Utilizing HeyGen to integrate AI-powered presentation content into a professional corporate video.
-- **Advanced Video Editing:** Using Wondershare Filmora to assemble, refine and structure video sequences.
-- **Motion Graphics:** Incorporating dynamic visual elements, titles, graphical overlays and workflow illustrations.
-- **Visual Storytelling:** Transforming complex business concepts into engaging and easily understandable visual content.
-- **B-Roll Integration:** Combining corporate footage, technology visuals and presenter sequences to enhance the narrative.
-- **Typography and Text Animation:** Incorporating professional titles, subtitles and highlighted keywords.
-- **Corporate Branding:** Maintaining a consistent premium black, gold and navy-blue visual identity throughout the production.
-- **Creative Direction:** Establishing the video's visual style, composition, pacing and overall presentation.
-- **Scene Composition:** Combining multiple visual elements, split-screen layouts and informational graphics.
-- **Post-Production:** Refining the overall presentation to deliver a polished, professional corporate video.
+- **Professional Video Editing:** Creating polished, engaging and visually consistent video productions.
+- **AI Video Production:** Developing AI-powered presenter videos and digital spokesperson content.
+- **Visual Storytelling:** Transforming complex information into compelling and understandable visual narratives.
+- **Scriptwriting & Content Development:** Developing professional scripts, promotional messages and creative concepts using AI-assisted tools.
+- **Motion Graphics & Animation:** Integrating animated text, graphical overlays, transitions and dynamic visual elements.
+- **Corporate Branding:** Producing content aligned with an organisation's visual identity, values and marketing objectives.
+- **Commercial Video Production:** Creating promotional videos that showcase products, services and business opportunities.
+- **Creative Direction:** Developing visual concepts, selecting imagery and establishing the overall production style.
+- **Audio & Visual Synchronisation:** Coordinating narration, background music, subtitles and visual sequences.
+- **Post-Production:** Refining video composition, pacing, transitions and overall presentation.
+- **AI Prompt Engineering:** Developing structured prompts to support creative content generation and production workflows.
+- **Digital Marketing Content:** Producing professional video content suitable for websites, social media and advertising campaigns.
 
-### Production Process
+## Software & Technologies
 
-1. Developed a visual approach aligned with the company's corporate identity.
-2. Utilized HeyGen for AI-powered presenter content.
-3. Assembled presenter footage, supporting visuals and corporate graphics in Wondershare Filmora.
-4. Integrated subtitles, branded titles, graphical overlays and visual sequences.
-5. Refined scene composition, pacing and visual consistency.
-6. Produced the final corporate promotional video.
+| Software | Application |
+|---|---|
+| HeyGen AI | AI presenters, digital avatars and video generation |
+| Wondershare Filmora | Professional video editing and post-production |
+| ChatGPT | Scriptwriting, creative concepts and content development |
+| Google Gemini | AI-assisted research, creative planning and content generation |
 
-### Software & Technologies Used
+## Video Production Services
 
-- HeyGen – AI Video Production
-- Wondershare Filmora – Video Editing and Post-Production
-- AI-Assisted Content Creation
-- Motion Graphics and Digital Visual Design
+- Corporate promotional videos
+- Business introduction videos
+- Product and service advertisements
+- Real estate marketing videos
+- AI spokesperson videos
+- Educational and training videos
+- Business explainer videos
+- Social media advertisements
+- Organisational awareness campaigns
+- Corporate presentations
 
-### Project Outcome
+## How My Videos Help Businesses & Organisations
 
-The final production demonstrates my ability to combine AI technology with creative editing techniques to deliver professional, brand-focused digital content suitable for corporate marketing, business presentations, social media and promotional campaigns.
+My video productions are designed to help businesses and organisations:
 
-My approach goes beyond traditional video editing by combining technology, creativity and strategic storytelling to turn business ideas into impactful visual experiences.
+- Strengthen their professional image and brand identity.
+- Increase customer engagement and brand awareness.
+- Communicate complex products and services more effectively.
+- Build credibility and customer trust.
+- Support lead generation and marketing campaigns.
+- Reduce production costs through AI-assisted workflows.
+- Improve employee training and organisational communication.
+- Establish a stronger digital presence.
+- Reach wider audiences through engaging visual content.
+
+## My Creative Philosophy
+
+I believe that every business has a story worth telling. My responsibility as a video editor is to bring that story to life through creativity, technology and purposeful visual communication.
+
+I do not simply create videos; I create visual experiences designed to communicate value, capture attention and support business growth.
+
+**Turning ideas into visuals. Transforming brands through storytelling. Empowering businesses through digital innovation.**
